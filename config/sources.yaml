@@ -1,0 +1,42 @@
+# Edit this file via PR to add, disable, or recategorize feeds.
+# `slug` is the stable identifier used to upsert sources into PostgreSQL.
+sources:
+  - slug: hacker-news
+    name: Hacker News
+    feed_url: https://hnrss.org/frontpage
+    site_url: https://news.ycombinator.com
+    category: tech
+    region: global
+    enabled: true
+
+  - slug: techcrunch
+    name: TechCrunch
+    feed_url: https://techcrunch.com/feed/
+    site_url: https://techcrunch.com
+    category: startups
+    region: us
+    enabled: true
+
+  - slug: ars-technica
+    name: Ars Technica
+    feed_url: https://feeds.arstechnica.com/arstechnica/technology-lab
+    site_url: https://arstechnica.com
+    category: tech
+    region: global
+    enabled: true
+
+  - slug: simon-willison
+    name: Simon Willison
+    feed_url: https://simonwillison.net/atom/everything/
+    site_url: https://simonwillison.net
+    category: ai
+    region: global
+    enabled: true
+
+  - slug: bbc-world
+    name: BBC World
+    feed_url: https://feeds.bbci.co.uk/news/world/rss.xml
+    site_url: https://www.bbc.com/news/world
+    category: world
+    region: global
+    enabled: true
